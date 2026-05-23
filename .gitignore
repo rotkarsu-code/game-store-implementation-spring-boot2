@@ -38,4 +38,4 @@ target/
 *.class
 *.log
 .env
-application.properties
+application-local.properties
